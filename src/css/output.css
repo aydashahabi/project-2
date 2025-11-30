@@ -2581,6 +2581,16 @@
       background-image: url('/src/images/footer.png');
     }
   }
+  .xs\:bg-\[url\(\'images\/banner-img\.jpg\'\)\] {
+    @media (width >= 340px) {
+      background-image: url('images/banner-img.jpg');
+    }
+  }
+  .xs\:bg-\[url\(\.\/images\/banner-img\.jpg\)\] {
+    @media (width >= 340px) {
+      background-image: url(./images/banner-img.jpg);
+    }
+  }
   .xs\:bg-\[url\(\/images\/banner-img\.jpg\)\] {
     @media (width >= 340px) {
       background-image: url(/images/banner-img.jpg);
@@ -4237,6 +4247,16 @@
   .lg\:bg-\[url\(\'\/src\/images\/footer\.png\'\)\] {
     @media (width >= 64rem) {
       background-image: url('/src/images/footer.png');
+    }
+  }
+  .lg\:bg-\[url\(\'images\/banner-img\.jpg\'\)\] {
+    @media (width >= 64rem) {
+      background-image: url('images/banner-img.jpg');
+    }
+  }
+  .lg\:bg-\[url\(\.\/images\/banner-img\.jpg\)\] {
+    @media (width >= 64rem) {
+      background-image: url(./images/banner-img.jpg);
     }
   }
   .lg\:bg-\[url\(\/images\/banner-img\.jpg\)\] {
