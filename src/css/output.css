@@ -1592,6 +1592,9 @@
       background-color: color-mix(in oklab, var(--color-neutral-950) 60%, transparent);
     }
   }
+  .bg-\[url\(\'\.\.\/src\/images\/banner-img\.jpg\'\)\] {
+    background-image: url('../src/images/banner-img.jpg');
+  }
   .p-2 {
     padding: calc(var(--spacing) * 2);
   }
@@ -2542,6 +2545,16 @@
   .xs\:bg-white {
     @media (width >= 340px) {
       background-color: var(--color-white);
+    }
+  }
+  .xs\:bg-\[url\(\'\.\.\/src\/images\/banner-img\.jpg\'\)\] {
+    @media (width >= 340px) {
+      background-image: url('../src/images/banner-img.jpg');
+    }
+  }
+  .xs\:bg-\[url\(\'\/images\/banner-img\.jpg\'\)\] {
+    @media (width >= 340px) {
+      background-image: url('/images/banner-img.jpg');
     }
   }
   .xs\:bg-\[url\(\'\/src\/images\/footer\.png\'\)\] {
