@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@font-face {
+    font-family:Es ;
+    src: url(../fonts/Estedad-Light.ttf);
+}
+@font-face {
+    font-family: number;
+    src: url(../fonts/number.ttf);
+}
+
+@theme{
+    --breakpoint-xs:340px;
+    --font-es:Es;
+    --font-number:number;
+
+}

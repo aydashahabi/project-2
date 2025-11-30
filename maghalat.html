@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقالات</title>
+  <link rel="stylesheet" href="./src/css/output.css">
+</head>
+
+<body class="bg-[#F3F3F3]">
+  <!-- #region wrapper-->
+  <div class="wrapper lg:max-w-[1440px] lg:mx-auto lg:w-full ">
+    <!-- #region banner-->
+    <div class="xs:h-[200px] xs:bg-[url(/src/images/banner-img.jpg)] xs:bg-cover xs:bg-center xs:bg-slate-950/50      
+            lg:max-w-full lg:h-[400px] lg:bg-[url(/src/images/banner-img.jpg)] lg:bg-cover lg:bg-center lg:bg-slate-950/50  
+                                     ">
+      <div class="w-full h-full  bg-neutral-950/60 relative
+      ">
+        <!-- #region menu-->
+        <div class="xs:h-auto xs:bg-white xs:mx-auto xs:flex xs:px-2 xs:justify-baseline xs:items-center xs:rounded-b-md 
+                 lg:max-w-[1224px] lg:h-24 lg:bg-white lg:mx-auto lg:rounded-b-2xl lg:px-8 lg:flex lg:flex-row lg:justify-between lg:items-center
+                    ">
+          <!-- #region logo-->
+          <div class="xs:w-[75px] xs:h-[30px] xs:bg-[url(/src/images/Logo.png)] xs:bg-center xs:bg-cover 
+                      lg:w-[152px] lg:h-[59px] lg:bg-[url(/src/images/Logo.png)] lg:bg-center lg:bg-cover
+                      "></div>
+          <!-- #endregion logo-->
+          <!-- #region center-menu-->
+          <div class=" menu-desktop lg:max-w-[557px] lg:h-7 lg:flex hidden">
+            <nav class="xs:h-full xs:flex-col xs:justify-center xs:items-center xs:gap-x-3
+                        lg:max-w-full lg:h-full lg:flex lg:flex-row  lg:justify-center lg:gap-x-8
+                          ">
+              <div><a href="tahvil.html" target="_blank"
+                  class="font-es xs:text-[9px] lg:text-[15px]  text-[#353535] font-bold ">تحویل خودرو</a>
+              </div>
+              <div><a href="specifications.html" target="_blank"
+                  class="font-es xs:text-[9px] lg:text-[15px] text-[#353535] font-bold ">مشخصات خودرو</a></div>
+              <div><a href="maghalat.html" target="_blank"
+                  class="font-es xs:text-[9px] lg:text-[15px] text-[#353535] font-bold ">مقالات</a></div>
+              <div><a href="qustion.html" target="_blank"
+                  class="font-es xs:text-[9px] lg:text-[15px] text-[#353535] font-bold ">سوالات شما</a>
+              </div>
+              <div><a href="useraccount.html" target="_blank"
+                  class="font-es xs:text-[9px]  lg:text-[15px]  text-[#353535] font-bold "> پرداخت ها</a>
+              </div>
+
+              <div><a href="#"><img src="./src/images/search.png" class="xs:w-3 xs:h-3 lg:w-6 lg:h-6 "></a></div>
+            </nav>
+          </div>
+
+          <div class=" menu-mobile lg:hidden block ">
+            <div class="dropdown">
+              <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+                </svg>
+              </div>
+
+              <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-md z-10 mt-2 w-32 p-2 shadow ">
+
+                <li><a href="tahvil.html" target="_blank" class="font-es text-[#353535] font-bold">تحویل خودرو</a></li>
+                <li><a href="specifications.html" target="_blank" class="font-es text-[#353535] font-bold">مشخصات
+                    خودرو</a></li>
+                <li><a href="maghalat.html" target="_blank" class="font-es text-[#353535] font-bold">مقالات</a></li>
+                <li><a href="qustion.html" target="_blank" class="font-es text-[#353535] font-bold">سوالات شما</a></li>
+                <li><a href="useraccount.html" target="_blank" class="font-es text-[#353535] font-bold">پرداخت ها</a>
+                </li>
+                <li><a><img src="./src/images/search.png" class="w-4 h-4"></a></li>
+
+              </ul>
+            </div>
+          </div>
+
+
+          <!-- #endregion center-menu-->
+          <!-- #region login-->
+          <div class="lg:mr-0 xs:mr-auto"><a href="#"
+              class="btn btn-primary btn-md xs:w-fit xs:h-6 xs:font-es xs:text-[6px]  lg:w-fit lg:h-9 lg:font-es lg:text-[14px]  bg-[#194BF0] font-normal">ورود
+              /
+              ثبت‌نام</a></div>
+          <!-- #endregion login-->
+        </div>
+        <!-- #endregion menu-->
+        <!-- #region page title-->
+        <div class="absolute xs:top-1/2 xs:left-1/2 xs:-translate-y-1/2 xs:-translate-x-1/2 xs:mx-auto 
+                    lg:top-1/2 lg:left-1/2 lg:-translate-y-1/2 lg:-translate-x-1/2 lg:mx-auto
+                      ">
+          <h1 class="text-[#FDB713] xs:text-[14px] lg:text-[31px] xs:pr-6.5 font-es font-bold mx-auto">مقالات</h1>
+          <div
+            class="lg:w-[155px] lg:h-[25px] xs:w-[100px] xs:h-5 xs:flex xs:justify-center xs:items-center xs:pl-0 lg:flex lg:justify-center lg:gap-2 lg:items-center lg:mx-auto lg:pl-0 ">
+            <h4 class="xs:text-[8px] lg:text-[13px] text-[#D7D7D7]">اتورنت </h4>
+            <img src="./src/images/arrow-left.png" class="xs:w-2 xs:h-2  lg:w-3 lg:h-3 text-[#D7D7D7] lg:mt-1" alt="">
+            <h4 class="xs:text-[8px] lg:text-[13px] text-[#D7D7D7]">مقالات</h4>
+
+
+          </div>
+        </div>
+        <!-- #endregion page title-->
+      </div>
+    </div>
+    <!-- #endregion banner-->
+    <!-- #region content-->
+    <div class="max-w-full lg:px-[110px] lg:pt-14  xs:px-5.5 xs:pt-9 ">
+      <!-- #region center-->
+      <div class="xs:grid xs:grid-cols-2 xs:gap-4  
+      lg:max-w-[1224px] lg:h-[1300px] lg:grid lg:grid-cols-[2fr_1fr] lg:gap-[25px] ">
+        <!-- #region right-->
+        <div class="right xs:gap-10 xs:flex xs:flex-col
+           lg:max-w-[807px] lg:h-[1300px] lg:gap-[25px] lg:flex lg:flex-col   ">
+          <div class="right-center xs:h-auto xs:gap-1 xs:grid xs:grid-cols-2 xs:grid-rows-3 
+                      lg:max-w-[807px] lg:h-[1158px] lg:gap-[25px] lg:grid lg:grid-cols-2 lg:grid-rows-3  ">
+            <div
+              class="xs:bg-[#ffff] xs:h-auto xs:rounded-md xs:border xs:border-[#D7D7D7] xs:flex xs:flex-col xs:p-2 xs:gap-2 
+                         lg:bg-[#ffff] lg:rounded-2xl lg:border lg:border-[#D7D7D7] lg:flex lg:flex-col lg:p-4 lg:gap-4">
+              <img src="./src/images/maghale/img-1.png" alt="" class="xs:w-auto xs:h-auto  xs:object-contain xs:rounded-md
+                    lg:w-[359px] lg:h-[195px] lg:object-cover lg:rounded-2xl ">
+              <h1
+                class="xs:text-[8px] xs:text-[#414141] xs:font-es xs:font-bold  lg:text-[16px] lg:text-[#414141] lg:font-es lg:font-bold ">
+                روش های مختلف برای اجاره خودرو </h1>
+              <p
+                class="xs:text-[#757575] xs:text-[8px] xs:font-es  lg:text-[#757575] lg:text-[12px] lg:font-es lg:line-clamp-2 ">
+                 امروزه با تغییراتی که در سبک زندگی
+                مردم و شرایط اقتصادی جوامع به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی شده
+                است.</p>
+              <div
+                class="xs:flex  xs:h-auto xs:w-full xs:overflow-hidden xs:px-auto lg:flex lg:max-w-[351px] lg:h-[25px] ">
+                <div class="flex xs:grid xs:grid-cols-2 xs:grid-rows-2 xs:overflow-hidden  xs:justify-center xs:items-center xs:text-center xs:gap-x-0
+                  lg:flex lg:justify-center lg:items-center lg:text-center lg:gap-1 ">
+                  <img src="./src/images/maghale/clock.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.75 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    3دقیقه</h1>
+                  <img src="./src/images/maghale/eye.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.5 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    1,213</h1>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="xs:bg-[#ffff] xs:h-auto xs:rounded-md xs:border xs:border-[#D7D7D7] xs:flex xs:flex-col xs:p-2 xs:gap-2 
+                         lg:bg-[#ffff] lg:rounded-2xl lg:border lg:border-[#D7D7D7] lg:flex lg:flex-col lg:p-4 lg:gap-4">
+              <img src="./src/images/maghale/img-2.jpg" alt="" class="xs:w-auto xs:h-auto  xs:object-contain xs:rounded-md
+                    lg:w-[359px] lg:h-[195px] lg:object-cover lg:rounded-2xl ">
+              <h1
+                class="xs:text-[8px] xs:text-[#414141] xs:font-es xs:font-bold  lg:text-[16px] lg:text-[#414141] lg:font-es lg:font-bold ">
+                روش های مختلف برای اجاره خودرو </h1>
+              <p
+                class="xs:text-[#757575] xs:text-[8px] xs:font-es  lg:text-[#757575] lg:text-[12px] lg:font-es lg:line-clamp-2 ">
+                 امروزه با تغییراتی که در سبک زندگی
+                مردم و شرایط اقتصادی جوامع به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی شده
+                است.</p>
+              <div
+                class="xs:flex  xs:h-auto xs:w-full xs:overflow-hidden xs:px-auto lg:flex lg:max-w-[351px] lg:h-[25px] ">
+                <div class="flex xs:grid xs:grid-cols-2 xs:grid-rows-2 xs:overflow-hidden  xs:justify-center xs:items-center xs:text-center xs:gap-x-0
+                  lg:flex lg:justify-center lg:items-center lg:text-center lg:gap-1 ">
+                  <img src="./src/images/maghale/clock.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.75 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    3دقیقه</h1>
+                  <img src="./src/images/maghale/eye.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.5 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    1,213</h1>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="xs:bg-[#ffff] xs:h-auto xs:rounded-md xs:border xs:border-[#D7D7D7] xs:flex xs:flex-col xs:p-2 xs:gap-2 
+                         lg:bg-[#ffff] lg:rounded-2xl lg:border lg:border-[#D7D7D7] lg:flex lg:flex-col lg:p-4 lg:gap-4">
+              <img src="./src/images/maghale/img-3.jpg" alt="" class="xs:w-auto xs:h-auto  xs:object-contain xs:rounded-md
+                    lg:w-[359px] lg:h-[195px] lg:object-cover lg:rounded-2xl ">
+              <h1
+                class="xs:text-[8px] xs:text-[#414141] xs:font-es xs:font-bold  lg:text-[16px] lg:text-[#414141] lg:font-es lg:font-bold ">
+                روش های مختلف برای اجاره خودرو </h1>
+              <p
+                class="xs:text-[#757575] xs:text-[8px] xs:font-es  lg:text-[#757575] lg:text-[12px] lg:font-es lg:line-clamp-2 ">
+                 امروزه با تغییراتی که در سبک زندگی
+                مردم و شرایط اقتصادی جوامع به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی شده
+                است.</p>
+              <div
+                class="xs:flex  xs:h-auto xs:w-full xs:overflow-hidden xs:px-auto lg:flex lg:max-w-[351px] lg:h-[25px] ">
+                <div class="flex xs:grid xs:grid-cols-2 xs:grid-rows-2 xs:overflow-hidden  xs:justify-center xs:items-center xs:text-center xs:gap-x-0
+                  lg:flex lg:justify-center lg:items-center lg:text-center lg:gap-1 ">
+                  <img src="./src/images/maghale/clock.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.75 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    3دقیقه</h1>
+                  <img src="./src/images/maghale/eye.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.5 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    1,213</h1>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="xs:bg-[#ffff] xs:h-auto xs:rounded-md xs:border xs:border-[#D7D7D7] xs:flex xs:flex-col xs:p-2 xs:gap-2 
+                         lg:bg-[#ffff] lg:rounded-2xl lg:border lg:border-[#D7D7D7] lg:flex lg:flex-col lg:p-4 lg:gap-4">
+              <img src="./src/images/maghale/img-4.jpg" alt="" class="xs:w-auto xs:h-auto  xs:object-contain xs:rounded-md
+                    lg:w-[359px] lg:h-[195px] lg:object-cover lg:rounded-2xl ">
+              <h1
+                class="xs:text-[8px] xs:text-[#414141] xs:font-es xs:font-bold  lg:text-[16px] lg:text-[#414141] lg:font-es lg:font-bold ">
+                روش های مختلف برای اجاره خودرو </h1>
+              <p
+                class="xs:text-[#757575] xs:text-[8px] xs:font-es  lg:text-[#757575] lg:text-[12px] lg:font-es lg:line-clamp-2 ">
+                 امروزه با تغییراتی که در سبک زندگی
+                مردم و شرایط اقتصادی جوامع به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی شده
+                است.</p>
+              <div
+                class="xs:flex  xs:h-auto xs:w-full xs:overflow-hidden xs:px-auto lg:flex lg:max-w-[351px] lg:h-[25px] ">
+                <div class="flex xs:grid xs:grid-cols-2 xs:grid-rows-2 xs:overflow-hidden  xs:justify-center xs:items-center xs:text-center xs:gap-x-0
+                  lg:flex lg:justify-center lg:items-center lg:text-center lg:gap-1 ">
+                  <img src="./src/images/maghale/clock.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.75 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    3دقیقه</h1>
+                  <img src="./src/images/maghale/eye.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.5 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    1,213</h1>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="xs:bg-[#ffff] xs:h-auto xs:rounded-md xs:border xs:border-[#D7D7D7] xs:flex xs:flex-col xs:p-2 xs:gap-2 
+                         lg:bg-[#ffff] lg:rounded-2xl lg:border lg:border-[#D7D7D7] lg:flex lg:flex-col lg:p-4 lg:gap-4">
+              <img src="./src/images/maghale/img-5.jpg" alt="" class="xs:w-auto xs:h-auto  xs:object-contain xs:rounded-md
+                    lg:w-[359px] lg:h-[195px] lg:object-cover lg:rounded-2xl ">
+              <h1
+                class="xs:text-[8px] xs:text-[#414141] xs:font-es xs:font-bold  lg:text-[16px] lg:text-[#414141] lg:font-es lg:font-bold ">
+                روش های مختلف برای اجاره خودرو </h1>
+              <p
+                class="xs:text-[#757575] xs:text-[8px] xs:font-es  lg:text-[#757575] lg:text-[12px] lg:font-es lg:line-clamp-2 ">
+                 امروزه با تغییراتی که در سبک زندگی
+                مردم و شرایط اقتصادی جوامع به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی شده
+                است.</p>
+              <div
+                class="xs:flex  xs:h-auto xs:w-full xs:overflow-hidden xs:px-auto lg:flex lg:max-w-[351px] lg:h-[25px] ">
+                <div class="flex xs:grid xs:grid-cols-2 xs:grid-rows-2 xs:overflow-hidden  xs:justify-center xs:items-center xs:text-center xs:gap-x-0
+                  lg:flex lg:justify-center lg:items-center lg:text-center lg:gap-1 ">
+                  <img src="./src/images/maghale/clock.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.75 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    3دقیقه</h1>
+                  <img src="./src/images/maghale/eye.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.5 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    1,213</h1>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="xs:bg-[#ffff] xs:h-auto xs:rounded-md xs:border xs:border-[#D7D7D7] xs:flex xs:flex-col xs:p-2 xs:gap-2 
+                         lg:bg-[#ffff] lg:rounded-2xl lg:border lg:border-[#D7D7D7] lg:flex lg:flex-col lg:p-4 lg:gap-4">
+              <img src="./src/images/maghale/img-6.jpg" alt="" class="xs:w-auto xs:h-auto  xs:object-contain xs:rounded-md
+                    lg:w-[359px] lg:h-[195px] lg:object-cover lg:rounded-2xl ">
+              <h1
+                class="xs:text-[8px] xs:text-[#414141] xs:font-es xs:font-bold  lg:text-[16px] lg:text-[#414141] lg:font-es lg:font-bold ">
+                روش های مختلف برای اجاره خودرو </h1>
+              <p
+                class="xs:text-[#757575] xs:text-[8px] xs:font-es  lg:text-[#757575] lg:text-[12px] lg:font-es lg:line-clamp-2 ">
+                 امروزه با تغییراتی که در سبک زندگی
+                مردم و شرایط اقتصادی جوامع به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار تحولاتی شده
+                است.</p>
+              <div
+                class="xs:flex  xs:h-auto xs:w-full xs:overflow-hidden xs:px-auto lg:flex lg:max-w-[351px] lg:h-[25px] ">
+                <div class="flex xs:grid xs:grid-cols-2 xs:grid-rows-2 xs:overflow-hidden  xs:justify-center xs:items-center xs:text-center xs:gap-x-0
+                  lg:flex lg:justify-center lg:items-center lg:text-center lg:gap-1 ">
+                  <img src="./src/images/maghale/clock.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.75 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    3دقیقه</h1>
+                  <img src="./src/images/maghale/eye.png" alt=""
+                    class="xs:w-[9px] xs:h-auto lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                  <h1
+                    class="xs:text-[7px] xs:text-[#757575] xs:font-number xs:pt-0.5 lg:text-[14px] lg:text-[#757575] lg:font-number lg:pt-0.5 ">
+                    1,213</h1>
+                </div>
+              </div>
+            </div>
+
+
+
+
+          </div>
+          <div class="xs:max-w-[400px] xs:mx-auto xs:flex xs:justify-center xs:items-center xs:gap-2 xs:px-4 xs:py-1 xs:mt-[-25px]  
+          lg:max-w-[807px] lg:mx-auto lg:flex lg:justify-center lg:items-center lg:gap-2 lg:px-4 lg:py-1 lg:mt-7 ">
+            <a href="#"
+              class="xs:text-[#194BF0] xs:text-[9px] lg:text-[#194BF0] lg:text-[18px]  font-es font-bold">مشاهده همه</a>
+            <img src="./src/images/maghale/arrow-left (1).png" alt="" class="xs:w-3 xs:h-3">
+          </div>
+
+
+
+
+        </div>
+        <!-- #endregion right-->
+        <!-- #region left-->
+        <div class="left  xs:h-auto xs:gap-3 xs:flex xs:flex-col lg:h-[770px] lg:gap-6 lg:flex lg:flex-col ">
+          <div class="top xs:h-7 xs:flex xs:justify-between xs:items-center xs:px-4 xs:py-2 xs:rounded-xl xs:bg-[#ffff] xs:font-es xs:text-[8px] lg:max-w-full lg:h-14 lg:flex lg:justify-between lg:items-center lg:px-4 lg:py-3.5 lg:rounded-xl lg:bg-[#ffff] lg:font-es lg:text-[12px]  
+                        ">
+            <input type="search" name="" placeholder="جستجو در سایت اجاره خودرو اتورنت" id="">
+            <button class="cursor-pointer"><img src="./src/images/maghale/search-normal.png" alt=""></button>
+          </div>
+
+          <div class="middle  xs:h-auto xs:rounded-xl xs:bg-[#ffff] xs:gap-1 xs:p-1 xs:flex xs:flex-col   lg:max-w-full lg:h-[568px] lg:rounded-xl lg:bg-[#ffff] lg:gap-[15px] lg:p-2 lg:flex lg:flex-col
+                         ">
+            <div class="first  xs:h-auto xs:gap-1.5 xs:p-1.5  lg:max-w-[156px] lg:h-16 lg:gap-2.5 lg:p-2.5">
+              <p
+                class="xs:text-[10px] xs:text-[#353535] xs:font-es xs:font-bold  lg:text-[24px] lg:text-[#353535] lg:font-es lg:font-bold ">
+                آخرین مقالات</p>
+              <div class="bg-[#D79C10] lg:h-1 xs:h-px lg:w-[60px] "></div>
+            </div>
+            <div class="second xs:h-auto xs:flex xs:flex-col  lg:max-w-[372px] lg:h-[456px] lg:flex lg:flex-col ">
+              <div class="xs:h-auto xs:flex xs:items-center xs:gap-1.5 xs:p-1.5 
+              lg:max-w-[372px] lg:h-[105px] lg:flex lg:items-center lg:gap-3 lg:p-3 ">
+                <img src="./src/images/maghale/img-7.jpg" alt="" class="xs:max-w-[42px] xs:h-[41px] xs:object-center xs:rounded-md
+                  lg:max-w-[82px] lg:h-[83px] lg:object-center lg:rounded-md  ">
+                <div class=" xs:flex xs:flex-col xs:gap-1.5 lg:flex lg:flex-col lg:gap-3 lg:w-[260px]  ">
+                  <h1 class="xs:text-[8px] xs:text-[#0e0e0e] xs:font-es lg:text-[16px] lg:text-[#0e0e0e] lg:font-es ">
+                    نگاهی به Lexus NX</h1>
+                  <div class="xs:flex xs:justify-start xs:items-center xs:text-center xs:gap-0.5  
+                  lg:flex lg:justify-start lg:items-center lg:text-center lg:gap-1 ">
+                    <img src="./src/images/maghale/clock.png" alt=""
+                      class="xs:w-[9px] xs:h-[9px] lg:w-[18px] lg:h-[18px] ">
+                    <h1
+                      class="xs:text-[7px] xs:text-[#868686] xs:font-number  lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5 ">
+                      3دقیقه</h1>
+                    <img src="./src/images/maghale/eye.png" alt=""
+                      class="lg:w-[18px] lg:h-[18px] lg:mr-2 xs:w-[9px] xs:h-[9px] ">
+                    <h1
+                      class="xs:text-[7px] xs:text-[#868686] xs:font-number lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5 ">
+                      1,213</h1>
+                  </div>
+                </div>
+              </div>
+
+              <div class="line  xs:h-px xs:bg-[#C2C2C2] lg:max-w-[372px] lg:h-px lg:bg-[#C2C2C2]"></div>
+
+              <div class="lg:max-w-[372px] lg:h-[105px] lg:flex lg:items-center lg:gap-3 lg:p-3 
+                          xs:h-auto xs:flex xs:items-center xs:gap-1.5 xs:p-1.5 ">
+                <img src="./src/images/maghale/img-8.jpg" alt="" class="lg:max-w-[82px] lg:h-[83px] lg:object-center lg:rounded-md
+                         xs:max-w-[42px] xs:h-[41px] xs:object-center xs:rounded-md">
+                <div class="lg:flex lg:flex-col lg:gap-3 lg:w-[260px]  xs:flex xs:flex-col xs:gap-1.5">
+                  <h1 class="lg:text-[16px] lg:text-[#0e0e0e] lg:font-es xs:text-[8px] xs:text-[#0e0e0e] xs:font-es ">
+                    نگاهی به Lexus NX</h1>
+                  <div class="lg:flex lg:justify-start lg:items-center lg:text-center lg:gap-1
+                              xs:flex xs:justify-start xs:items-center xs:text-center xs:gap-0.5">
+                    <img src="./src/images/maghale/clock.png" alt=""
+                      class="lg:w-[18px] lg:h-[18px] xs:w-[9px] xs:h-[9px]">
+                    <h1
+                      class="lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5 xs:text-[7px] xs:text-[#868686] xs:font-number ">
+                      3دقیقه</h1>
+                    <img src="./src/images/maghale/eye.png" alt=""
+                      class="lg:w-[18px] lg:h-[18px] lg:mr-2 xs:w-[9px] xs:h-[9px] ">
+                    <h1
+                      class="lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5 xs:text-[7px] xs:text-[#868686] xs:font-number ">
+                      1,213</h1>
+                  </div>
+                </div>
+              </div>
+
+              <div class="line xs:h-px xs:bg-[#C2C2C2]  lg:max-w-[372px] lg:h-px lg:bg-[#C2C2C2]"></div>
+
+              <div class="xs:h-auto xs:flex xs:items-center xs:gap-1.5 xs:p-1.5 
+              lg:max-w-[372px] lg:h-[105px] lg:flex lg:items-center lg:gap-3 lg:p-3 
+                          ">
+                <img src="./src/images/maghale/img-9.png" alt="" class=" xs:max-w-[42px] xs:h-[41px] xs:object-cover xs:object-center  xs:rounded-md
+                  lg:max-w-[82px] lg:h-[83px] lg:object-center lg:rounded-md
+                        ">
+                <div class="xs:flex xs:flex-col xs:gap-1.5 lg:flex lg:flex-col lg:gap-3 lg:w-[260px]  ">
+                  <h1 class="xs:text-[8px] xs:text-[#0e0e0e] xs:font-es lg:text-[16px] lg:text-[#0e0e0e] lg:font-es ">
+                    نگاهی به Lexus NX</h1>
+                  <div class=" xs:flex xs:justify-start xs:items-center xs:text-center xs:gap-0.5
+                              lg:flex lg:justify-start lg:items-center lg:text-center lg:gap-1
+                             ">
+                    <img src="./src/images/maghale/clock.png" alt=""
+                      class="xs:w-[9px] xs:h-[9px] lg:w-[18px] lg:h-[18px] ">
+                    <h1
+                      class=" xs:text-[7px] xs:text-[#868686] xs:font-number lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5">
+                      3دقیقه</h1>
+                    <img src="./src/images/maghale/eye.png" alt=""
+                      class="xs:w-[9px] xs:h-[9px] lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                    <h1
+                      class="lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5 xs:text-[7px] xs:text-[#868686] xs:font-number ">
+                      1,213</h1>
+                  </div>
+                </div>
+              </div>
+
+              <div class="line xs:h-px xs:bg-[#C2C2C2] lg:max-w-[372px] lg:h-px lg:bg-[#C2C2C2] "></div>
+
+              <div class="xs:h-auto xs:flex xs:items-center xs:gap-1.5 xs:p-1.5 
+                     lg:max-w-[372px] lg:h-[105px] lg:flex lg:items-center lg:gap-3 lg:p-3 
+                          ">
+                <img src="./src/images/maghale/img-10.jpg" alt="" class=" xs:max-w-[42px] xs:h-[41px] xs:object-center xs:rounded-md
+                  lg:max-w-[82px] lg:h-[83px] lg:object-center lg:rounded-md
+                        ">
+                <div class="xs:flex xs:flex-col xs:gap-1.5 lg:flex lg:flex-col lg:gap-3 lg:w-[260px]  ">
+                  <h1 class=" xs:text-[8px] xs:text-[#0e0e0e] xs:font-es lg:text-[16px] lg:text-[#0e0e0e] lg:font-es">
+                    نگاهی به Lexus NX</h1>
+                  <div class=" xs:flex xs:justify-start xs:items-center xs:text-center xs:gap-0.5 
+                             lg:flex lg:justify-start lg:items-center lg:text-center lg:gap-1
+                              ">
+                    <img src="./src/images/maghale/clock.png" alt=""
+                      class="xs:w-[9px] xs:h-[9px] lg:w-[18px] lg:h-[18px] ">
+                    <h1
+                      class="xs:text-[7px] xs:text-[#868686] xs:font-number lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5 ">
+                      3دقیقه</h1>
+                    <img src="./src/images/maghale/eye.png" alt=""
+                      class="xs:w-[9px] xs:h-[9px] lg:w-[18px] lg:h-[18px] lg:mr-2 ">
+                    <h1
+                      class="xs:text-[7px] xs:text-[#868686] xs:font-number lg:text-[14px] lg:text-[#868686] lg:font-number lg:pt-0.5 ">
+                      1,213</h1>
+                  </div>
+                </div>
+              </div>
+
+
+            </div>
+
+
+          </div>
+          <div class="last xs:h-auto xs:rounded-md xs:bg-[#ffff] xs:gap-1 xs:pb-1.5 xs:px-1.5 xs:flex xs:flex-col   
+                     lg:max-w-full lg:h-[130px] lg:rounded-md lg:bg-[#ffff] lg:flex lg:flex-col lg:gap-[9px] lg:pb-3.5 lg:px-2.5
+                                      ">
+            <div class="xs:pt-1 xs:gap-0.5 lg:max-w-[143px] lg:h-16 lg:gap-2.5 lg:pt-1 ">
+              <p
+                class="xs:text-[10px] xs:text-[#353535] xs:font-es xs:font-bold lg:text-[24px] text-[#353535] font-es font-bold ">
+                برچسب ها</p>
+              <div class=" xs:bg-[#D79C10] xs:h-px lg:bg-[#D79C10] lg:w-[60px] lg:h-1"></div>
+            </div>
+            <div class="xs:h-auto xs:flex xs:justify-between xs:items-center xs:gap-[7px] xs:p-1.5 xs:px-auto
+              lg:max-w-[389px] lg:h-[35px] lg:flex lg:justify-between lg:items-center lg:gap-[15px] lg:p-2.5 lg:px-2.5
+                      ">
+              <div class="xs:bg-[#F3F3F3] xs:h-auto xs:rounded-2xl xs:flex xs:items-center xs:py-0.5 xs:px-1.5
+                lg:bg-[#F3F3F3] lg:max-w-[86px] lg:h-[35px] lg:rounded-2xl lg:flex lg:items-center lg:py-1.5 lg:px-2.5
+                         ">
+                <h1
+                  class=" xs:text-[5px] xs:text-[#494949] xs:font-es xs:text-center lg:text-[12px] lg:text-[#494949] lg:font-es">
+                  اجاره خودرو</h1>
+              </div>
+              <div class="xs:bg-[#F3F3F3] xs:h-auto xs:rounded-2xl xs:flex xs:items-center xs:py-0.5 xs:px-1.5
+                lg:bg-[#F3F3F3] lg:max-w-[86px] lg:h-[35px] lg:rounded-2xl lg:flex lg:items-center lg:py-0.5 lg:px-2.5
+                         ">
+                <h1
+                  class="xs:text-[5px] xs:text-[#494949] xs:font-es xs:text-center lg:text-[12px] lg:text-[#494949] lg:font-es ">
+                  مرسدس بنز</h1>
+              </div>
+              <div class="xs:bg-[#F3F3F3] xs:h-auto xs:rounded-2xl xs:flex xs:items-center xs:py-0.5 xs:px-1.5
+                lg:bg-[#F3F3F3] lg:max-w-[86px] lg:h-[35px] lg:rounded-2xl lg:flex lg:items-center lg:py-0.5 lg:px-3
+                       ">
+                <h1
+                  class="xs:text-[5px] xs:text-[#494949] xs:font-es xs:text-center lg:text-[12px] lg:text-[#494949] lg:font-es ">
+                  ون</h1>
+              </div>
+              <div class="xs:bg-[#F3F3F3] xs:h-auto xs:rounded-2xl xs:flex xs:items-center xs:py-0.5 xs:px-1.5 
+                lg:bg-[#F3F3F3] lg:max-w-[86px] lg:h-[35px] lg:rounded-2xl lg:flex lg:items-center lg:py-0.5 lg:px-2.5
+                         ">
+                <h1
+                  class="xs:text-[5px] xs:text-[#494949] xs:font-es xs:text-center lg:text-[12px] lg:text-[#494949] lg:font-es ">
+                  بدون راننده</h1>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- #endregion left-->
+
+      </div>
+      <!-- #endregion center-->
+
+
+      <!-- #region footer-->
+      <div
+        class="xs:h-auto xs:mx-auto xs:bg-[#292D32D9] xs:bg-[url('/src/images/footer.png')] xs:bg-cover xs:bg-center xs:rounded-2xl xs:p-4 xs:flex xs:flex-col xs:mt-3 
+              lg:max-w-[1218px] lg:h-[451px] lg:mx-auto lg:bg-[#292D32D9] lg:bg-[url('/src/images/footer.png')] lg:bg-cover lg:bg-center lg:rounded-2xl lg:p-12 lg:flex lg:flex-col ">
+        <!-- #region footer-1-->
+        <div class="xs:grid xs:grid-cols-3 xs:border xs:border-[#868686] xs:rounded-2xl xs:divide-x xs:divide-[#868686] xs:text-white xs:h-auto xs:w-full xs:justify-between xs:py-2   
+          lg:grid lg:grid-cols-3 lg:border lg:border-[#868686] lg:rounded-2xl lg:divide-x-2 lg:divide-[#868686] lg:text-white lg:h-[101px] lg:w-full lg:justify-between lg:py-4
+                 ">
+
+          <div
+            class="first flex  xs:flex xs:flex-col xs:items-center xs:justify-center xs:gap-2 lg:flex-row lg:items-center lg:justify-center lg:gap-4  ">
+            <img src="./src/images/icon-1.png" alt="" class="lg:w-12 lg:h-12 xs:w-6 xs:h-6">
+            <div class="xs:flex xs:flex-col xs:h-[34px] xs:text-center xs:text-[8px] xs:font-es xs:leading-4    
+                        lg:flex lg:flex-col lg:max-w-[113px] lg:h-[69px] lg:text-center lg:text-[16px] lg:font-es lg:leading-8
+                     ">
+              <h1>ارتباط با ما</h1>
+              <h1>0912-21326545</h1>
+            </div>
+          </div>
+          <div
+            class="center flex xs:flex-col xs:items-center xs:justify-center xs:gap-2  lg:flex-row lg:items-center lg:justify-center lg:gap-4  ">
+            <img src="./src/images/icon-2.png" alt="" class="xs:w-6 xs:h-6  lg:w-12 lg:h-12 ">
+            <div class="xs:flex xs:flex-col xs:h-[34px] xs:text-center xs:text-[8px] xs:font-es xs:leading-4
+            lg:flex lg:flex-col lg:max-w-[113px] lg:h-[69px] lg:text-center lg:text-[16px] lg:font-es lg:leading-8
+                     ">
+              <h1>ایمیل</h1>
+              <h1>autorent@info.com</h1>
+            </div>
+          </div>
+          <div
+            class="left flex xs:items-center xs:justify-center xs:gap-2   lg:flex-row lg:items-center lg:justify-center lg:gap-4 xs:flex-col ">
+            <img src="./src/images/icon-3.png" alt="" class="xs:w-6 xs:h-6  lg:w-12 lg:h-12 ">
+            <div class="xs:flex xs:flex-col xs:h-[34px] xs:text-center xs:text-[8px] xs:font-es xs:leading-4
+                      lg:flex lg:flex-col  lg:max-w-[113px] lg:h-[69px] lg:text-center lg:text-[16px] lg:font-es lg:leading-8
+                      ">
+              <h1>آدرس</h1>
+              <h1>تهران- خ شادمان</h1>
+            </div>
+          </div>
+        </div>
+        <!-- #endregion footer-1-->
+        <!-- #region footer-2-->
+        <div class="footer-2 flex  xs:h-auto xs:mx-auto xs:mt-2 xs:flex-col xs:justify-between xs:px-[30px] xs:gap-5 xs:text-[#FFFFFF]
+             lg:max-w-[1170px] lg:h-[233px] lg:mx-auto lg:mt-4 lg:flex-row  lg:justify-between lg:px-[60px] lg:gap-[88px] lg:text-[#FFFFFF]
+                         ">
+          <div class="right xs:flex xs:flex-col xs:gap-3 xs:mx-auto  
+          lg:flex lg:flex-col lg:gap-6 lg:max-w-auto lg:h-auto
+                          ">
+            <img src="./src/images/footer-logo.png" alt="" class="  xs:h-auto w-[151px] lg:max-w-[151px] lg:h-[59px] ">
+            <p class=" xs:text-[8px] xs:leading-[130%] xs:h-auto xs:font-es xs:transition-all 
+                  lg:text-[14px] lg:max-w-[400px] lg:leading-[180%] lg:h-auto lg:font-es    ">اتورنت
+              با رویکرد اعتماد به مشتری، با در اختیار داشتن بزرگترین ناوگان خودرویی متشکل از انواع خودروهای صفر کیلومتر،
+              اقتصادی تا تجاری در سراسر کشور ایران آماده خدمت‌رسانی به مشتریان است.</p>
+          </div>
+          <div class="center flex-col  xs:flex xs:flex-row xs:justify-between xs:h-auto xs:mx-auto xs:gap-5.5 
+          lg:flex lg:flex-col lg:max-w-[134px] lg:h-[156px] lg:gap-3
+                            ">
+            <h1 class="xs:text-[7px] xs:font-es  lg:text-[14px] lg:font-es ">دسترسی آسان</h1>
+            <h1 class=" xs:text-[7px] xs:font-es lg:text-[14px] lg:font-es">سوالات متداول</h1>
+            <h1 class="xs:text-[7px] xs:font-es lg:text-[14px] lg:font-es ">تماس با ما</h1>
+            <h1 class=" xs:text-[7px] xs:font-es lg:text-[14px] lg:font-es">درباره ما</h1>
+          </div>
+          <div class="left xs:mx-auto xs:h-10 xs:flex xs:flex-col xs:justify-center xs:gap-2  
+          lg:max-w-[320px] lg:mx-auto lg:h-20 lg:flex lg:flex-col lg:justify-center lg:gap-4 lg:mt-10  
+                         ">
+            <h1 class="xs:text-[10px] xs:font-es xs:font-bold xs:mx-auto  lg:text-[16px] lg:font-es lg:font-bold ">
+              خبرنامه
+            </h1>
+            <div class="xs:h-5 xs:border xs:border-[#b6b6b6] xs:rounded xs:flex  xs:justify-between xs:items-center xs:px-0.5
+              lg:w-[320px] lg:h-10 lg:border lg:border-[#b6b6b6] lg:rounded lg:flex  lg:justify-between lg:items-center lg:px-1
+                                 ">
+              <input type="email"
+                class="xs:font-es xs:text-[7px] xs:text-[#dbdada]   lg:font-es lg:text-[12px] lg:text-[#dbdada]  "
+                placeholder="ایمیل خود را وارد کنید">
+              <button
+                class="xs:btn xs:h-4 xs:bg-[#FDB713] xs:text-[7px] xs:font-es   lg:btn lg:max-w-[70px] lg:h-8 lg:bg-[#FDB713] lg:text-[14px] lg:font-es  ">ارسال</button>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- #endregion footer-2-->
+        <!-- #region footer-3-->
+        <div class="line xs:bg-[#868686] xs:h-px xs:mt-4 lg:bg-[#868686] lg:max-w-[1120px] lg:h-px "></div>
+        <div class=" xs:flex xs:justify-center xs:items-center xs:mx-auto
+              lg:pt-6 lg:max-w-[315px] lg:h-[25px] lg:flex lg:justify-center lg:items-center lg:mx-auto
+                   ">
+          <img src="./src/images/footer-last.png" alt="" class="xs:w-3 xs:h-3  lg:w-6 lg:h-6 ">
+          <p class="xs:text-[7px] xs:font-es xs:text-[#9A9A9A]  lg:text-[14px] lg:font-es lg:text-[#9A9A9A]  ">تمامی
+            حقوق
+            این وبسایت متعلق به اتورنت می‌باشد</p>
+        </div>
+
+        <!-- #endregion footer-3-->
+      </div>
+      <!-- #endregion footer-->
+    </div>
+    <!-- #endregion content-->
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+  <!-- #endregion wrapper-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="./src/js/main.js"></script>
+</body>
+
+</html>
